@@ -31,6 +31,6 @@ No build tools, dependencies, or backend setup required.
 
 ---
 
-## 🙏 Credits
+##  Credits
 - **Typography:** [Manrope](https://fonts.google.com/specimen/Manrope) via Google Fonts.
 - **Memes:** Embedded base64 reaction memes used as post-workout rewards (`MEMES` object in `index.html`).
