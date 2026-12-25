@@ -1,6 +1,6 @@
-# RepSquad 🏋️‍♂️
+# FitBuddies 🏋️‍♂️
 
-A lightweight, mobile-first fitness habit app built specifically for beginners. RepSquad helps users build consistency through short workouts, zero-guilt comebacks, celebratory memes, and friendly accountability.
+A lightweight, mobile-first fitness habit app built specifically for beginners. FitBuddies helps users build consistency through short workouts, zero-guilt comebacks, celebratory memes, and friendly accountability.
 
  **Live Demo:** : (https://hudakhan27.github.io/fitbuddies/)
 
